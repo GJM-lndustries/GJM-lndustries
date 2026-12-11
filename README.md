@@ -20,7 +20,7 @@ Free web app that helps Colombian high school students prepare for the ICFES Sab
 - [Live site](https://proicfes.com.co) | [Source code](https://github.com/GJM-lndustries/gjm-lndustries.github.io)
 
 ### [English Quest](https://gjm-lndustries.github.io/english-quest/)
-Game-style web app for learning English, with levels, experience points, daily challenges and achievements. Built with HTML, CSS and JavaScript.
+Game-style web app to practice English grammar and vocabulary, with XP, day streaks and achievements. Built with HTML, CSS and JavaScript.
 
 - [Live site](https://gjm-lndustries.github.io/english-quest/) | [Source code](https://github.com/GJM-lndustries/english-quest)
 
